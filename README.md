@@ -4,7 +4,7 @@ I made this so my friend and I could watch YouTube together in Minecraft. If I p
 
 [![Screen Sync in Minecraft. The terminal, laptop and theater screen all show the same frame.](screen-sync.png)](https://www.curseforge.com/minecraft/mc-mods/screen-sync)
 
-**[Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/screen-sync)** · Tyler made the laptop and terminal.
+**[Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/screen-sync)** · NubzDoctor made the laptop and terminal.
 
 ## [Mutual](https://github.com/NubzParmesan/mutual)
 
